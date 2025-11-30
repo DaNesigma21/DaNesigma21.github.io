@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+
+<head>
+    <title>Як працюють тріггери в Geometry Dash</title>
+    <link rel="stylesheet" href="Як працюють трігери в гд.css">
+</head>
+
+<body>
+<div class="wrapper">
+    <h1 id="nav" align="center">Як працюють Col, Move, Stop, Alpha, Toggle триггери</h1>
+    <div class="container1">
+        <h4 class="text-block1" align="center">Перед тим, як створювати рівень, треба знати, як працюють основні
+            тригери, щоб рівень могли
+            рейтнути хочаб на
+            старрейт. Не всі триггери обов'язково знати, щоб зробити хороший рівень, але чим більше, тим краще й легше
+            буде даватись будівництво рівня.</h4>
+        <img align="right" class="col-tr-img" src="Курс картинки/Colour Trigger.jpg">
+    </div><br><br><br><br><br><br><br><br><br><br><br><br><br><div class="br-that-can-be-deleted-1440px-screen">
+    <div class="br-that-can-be-deleted-320px-screen"><br>
+    <br>
+    <div class="br-that-can-be-deleted-375px-screen"><br><br>
+    <div class="br-that-can-be-deleted-425px-screen"><br><br></div>
+            </div>
+        </div>
+        <div class="br-that-can-be-in-768px-screen"><br><br><br></div>
+    </div>
+    <h2 align="center" class="h2-list">Список триггерів</h2>
+    <h2 class="h1-menu" align="center"><span>- - - - - - - - - - - - - - - - </span><span
+            class="item-that-can-be-deleted-320px-screen">- - <span
+                class="item-that-can-be-deleted-425-375-768px-screen">- - - - - - - - -<span
+                    class="item-that-can-be-deleted-1440px-screen"> - - - - - - - - - </span></span></span></h2>
+        <ul class="ul-menu">
+            <li class="li-menu move-menu"><a href=""><button class="button-ul main-button-ul">Основа</button></a></li>
+            <li class="li-menu first-li-menu"><a href="Як працюють трігери в гд.html"><button class="button-ul">Colour</button></a></li>
+            <li class="li-menu move-menu"><a href="#"><button class="button-ul">Move</button></a></li>
+            <li class="li-menu stop-menu"><a href="Stop Триггер.html"><button class="button-ul">Stop</button></a></li>
+            <li class="li-menu alpha-menu"><a href="Alpha Триггер.html"><button class="button-ul"><span>Alpha</span></button></a></li>
+            <li class="li-menu toggle-menu"><a href=""><button class="button-ul">Toggle</button></a></li>
+        </ul>
+    <h2 class="h1-menu" align="center"><span>- - - - - - - - - - - - - - - - </span><span
+            class="item-that-can-be-deleted-320px-screen">- - <span
+                class="item-that-can-be-deleted-425-375-768px-screen">- - - - - - - - -<span
+                    class="item-that-can-be-deleted-1440px-screen"> - - - - - - - - - </span></span></span></h2>
+    <h2 align="center" class="col-tr-425px">Colour Триггер</h2>
+
+    <p align="center">Цей триггер дуже важливий, адже може міняти колір об'єкта, фону і т.д.<br>
+        Знизу ви можете побачити список, який розказує за кожну опцію в тригері:</p><br><br>
+    <h2 align="center" class="list-pic-425px">Список</h2>
+    <div class="ol-parent">
+        <h2 align="center">1.</h2>
+        <p align="center">Замість вибору кольору (7.) можна вибрати группу кольору, і налаштувати HSV (карт.2).
+        </p>
+        <h2 align="center">2.</h2>
+        <p align="center">Колір, який ви вибрали, буде змішуватись з іншими об'єктами (якщо в 5. не вибран фон,
+            підлога і
+            т.д.).</p>
+        <h2 align="center">3.</h2>
+        <p align="center">амість кольору, який ви вибрали, ставить 1 колір гравця (Player Color 1) або 2 колір
+            (Player Color
+            2).</p>
+        <h2 align="center">4.</h2>
+        <p align="center">Час, за який колір змінится від минулого до вибраного тут кольору (в секундах).</p>
+        <h2 align="center">5.</h2>
+        <p align="center">Группа кольору, яка зміниться. Якщо натиснути на "+" (карт. 3) можна вибрати інший
+            тип:</p>
+        <ul>
+            <li>Задній фон (BG)</li>
+            <li>1 колір підлоги (G1)</li>
+            <li>2 колір підлоги (G2)</li>
+            <li>Лінія між фоном і підлогою (Line)</li>
+            <li>Початковий колір (який ставится відразу) деяких об'єктів (карт. 4) наприклад: у декоративних
+                анімірованих кругів ставиться 1 колір гравця (OBJ)</li>
+            <li>лінія, яка робить об'єкти 3д виду (карт. 5) (3DL)</li>
+            <li>1 колір підграунду (карт. 6) (MG)</li>
+            <li>2 колір підграунду (MG2)</li>
+        </ul>
+        <h2 align="center">6.</h2>
+        <p align="center">Видимість кольору (0 - невидимий, 1 - видимий).</p>
+        <h2 align="center">7.</h2>
+        <p align="center">Колір, на який зміниться об'єкт.</p>
+        <h2 align="center" s>8.</h2>
+        <p align="center">(Знизу) Інший спосіб вставлення кольору (через RGB, або шестизначний HEX-код). Зверху
+            - поверхносна
+            інформація, як користуватись триггером.</p>
+    </div>
+    <h2 align="center" class="list-pic-425px">Картинки</h2>
+    <div class="gallerypic">
+        <figure>
+            <img src="Курс картинки/map1.jpg" class="imgpic" alt="Зображення не завантажилось.
+        Спробуйте ще раз :|">
+            <figcaption>Картинка 1</figcaption>
+        </figure>
+
+        <figure>
+            <img src="Курс картинки/map2.jpg" class="imgpic" alt="Зображення не завантажилось.
+        Спробуйте ще раз :|">
+            <figcaption>Картинка 2</figcaption>
+        </figure>
+
+        <figure>
+            <img src="Курс картинки/map3.jpg" class="imgpic" alt="Зображення не завантажилось.
+        Спробуйте ще раз :|">
+            <figcaption>Картинка 3</figcaption>
+        </figure>
+
+        <figure>
+            <img src="Курс картинки/map4.jpg" class="imgpic" alt="Зображення не завантажилось.
+        Спробуйте ще раз :|">
+            <figcaption>Картинка 4</figcaption>
+        </figure>
+
+        <figure>
+            <img src="Курс картинки/map5.jpg" class="imgpic" alt="Зображення не завантажилось.
+        Спробуйте ще раз :|">
+            <figcaption>Картинка 5</figcaption>
+        </figure>
+
+        <figure>
+            <img src="Курс картинки/map6.jpg" class="imgpic" alt="Зображення не завантажилось.
+        Спробуйте ще раз :|">
+            <figcaption>Картинка 6</figcaption>
+        </figure>
+    </div>
+</div>
+    <a class="button-nav" href="#nav"><span>^</span></a>
+
+</body>
+
+</html>

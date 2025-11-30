@@ -1,0 +1,143 @@
+@font-face {
+    font-family: 'Pusab-Regular';
+    src: url('Шрифт/Pusab-Regular.woff2') format('woff2'),
+        url('Шрифт/Pusab-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Pusab-Medium';
+    src: url('Шрифт/PusabRus.woff2') format('woff2'),
+        url('Шрифт/PusabRus.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'PP-Pangram-Sans-Rounded-Bold';
+    src: url('Шрифт/PPPangramSansRounded-Bold.woff2') format('woff2'),
+        url('Шрифт/PPPangramSansRounded-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+.ul-menu {
+    list-style: none;
+     margin: 0;
+      padding-left: 0;
+}
+
+.li-menu {
+    display: inline;
+}
+
+.first-li-menu {
+    margin-left: 3%;
+     position: relative;
+      overflow: hidden;
+}
+
+.first-li-menu span {
+    display: block;
+     opacity: 1;
+}
+
+.first-li-menu::after {
+    content: "Ви тут";
+     position: absolute;
+      top: -30px;
+       left: 18%;
+        opacity: 0;
+         -webkit-text-stroke: 3px #000000;
+           color: white;
+            text-shadow: 0px 0px 5px rgba(0, 0, 0, 0.5);
+             font-size: 53px;
+              text-align: center;
+               margin: 10px;
+            
+}
+
+.first-li-menu:hover span {
+    opacity: 0;
+}
+
+.first-li-menu:hover::after {
+  opacity: 1;
+   filter: hue-rotate(40deg);
+}
+
+.h1-menu {
+    font-size: 60px;
+}
+
+.button-ul {
+    text-align: center;
+     background-image: url("Курс картинки/Button.png");
+      margin: 10px;
+    width: 324px;
+     height: 132px;
+      border-radius: 30px;
+       font-size: 50px;
+        font-family: 'Pusab-Regular','Pusab-Medium','PP-Pangram-Sans-Rounded-Bold';
+         -webkit-text-stroke: 3px #000000;
+           color: white;
+            background-size: cover;
+             background-position: center;
+}
+
+.button-ul:hover {
+    filter: hue-rotate(40deg);
+}
+
+.button-nav {
+     background-image: url("Курс картинки/Buttoncircle.png");
+      background-size: cover;
+       background-position: center;
+        width: 200px;
+         height: 123px;
+          text-align: center;
+             -webkit-text-stroke: 5px #000000;
+              color: white;
+                font-size: 100px;
+                 font-family: 'Pusab-Regular','Pusab-Medium','PP-Pangram-Sans-Rounded-Bold';
+                  top: 2%;
+                   margin-left: 92.75%;
+                    position: fixed;
+                     bottom: 1%;
+                       text-decoration: none;
+                        display: block;
+               
+}
+
+.button-nav span {
+    text-shadow: 0px 0px 5px rgba(0, 0, 0, 0.5);
+}
+
+body {
+   color: white;
+    -webkit-text-stroke: 1px #000000;
+     text-shadow: 0px 0px 5px rgba(0, 0, 0, 0.5);
+      font-family: 'Pusab-Regular','Pusab-Medium','PP-Pangram-Sans-Rounded-Bold';
+       font-size: 25px;
+        position: relative;
+}
+
+body::before {
+    content: "";
+     position: fixed;
+      top: 0;
+       right: 0;
+        left: 0;
+         bottom: 0;
+          background: url("Курс картинки/BI.png");
+           filter: blur(5px);
+            z-index: -1; 
+}
+
+img {
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+}

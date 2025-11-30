@@ -1,0 +1,911 @@
+@font-face {
+    font-family: 'Pusab-Regular';
+    src: url('Шрифт/Pusab-Regular.woff2') format('woff2'),
+        url('Шрифт/Pusab-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Pusab-Medium';
+    src: url('Шрифт/PusabRus.woff2') format('woff2'),
+        url('Шрифт/PusabRus.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'PP-Pangram-Sans-Rounded-Bold';
+    src: url('Шрифт/PPPangramSansRounded-Bold.woff2') format('woff2'),
+        url('Шрифт/PPPangramSansRounded-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@keyframes startanim {
+    0% {opacity: 0; transform: translate(0px,60px)}
+    100% {opacity: 1; transform: translate(0px,0px)}
+}
+
+body {
+   color: white;
+    -webkit-text-stroke: 1px #000000;
+     text-shadow: 0px 0px 5px rgba(0, 0, 0, 0.5);
+      font-family: 'Pusab-Regular','Pusab-Medium','PP-Pangram-Sans-Rounded-Bold';
+       font-size: 25px;
+        position: relative;
+}
+
+body::before {
+    content: "";
+     position: fixed;
+      top: 0;
+       right: 0;
+        left: 0;
+         bottom: 0;
+          background: url("Курс картинки/BI.png");
+           filter: blur(5px);
+            z-index: -1; 
+}
+
+img {
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+}
+
+.wrapper {
+    animation: startanim 1s 1 ease-out;
+}
+
+.text-block1 {
+    float: left;
+     width: 50%;
+      margin-left: 12%;
+       margin-top: 10%;
+}
+
+.col-tr-img {
+    border: 7.5px solid black;
+     width: 20%;
+      height: auto;
+       border-radius: 20px;
+        float: right;
+         margin-right: 30px;
+}
+
+.br-that-can-be-in-768px-screen {
+    display: none;
+}
+
+.h1-menu {
+    font-size: 60px;
+}
+
+.ul-menu {
+    list-style: none;
+     margin: 0;
+      padding-left: 0;
+}
+
+.li-menu {
+    display: inline;
+}
+
+.move-menu:hover {
+    filter: hue-rotate(40deg);
+}
+
+.first-li-menu:hover {
+    filter: hue-rotate(40deg);
+}
+
+.alpha-menu:hover {
+    filter: hue-rotate(40deg);
+}
+
+.toggle-menu:hover {
+    filter: hue-rotate(40deg);
+}
+
+.stop-menu {
+     position: relative;
+      overflow: hidden;
+}
+
+.stop-menu span {
+    display: block;
+     opacity: 1;
+}
+
+.stop-menu::after {
+    content: "Ви тут";
+     position: absolute;
+      top: -32px;
+       left: 13%;
+        opacity: 0;
+         -webkit-text-stroke: 3px #000000;
+           color: white;
+            text-shadow: 0px 0px 5px rgba(0, 0, 0, 0.5);
+             font-size: 53px;
+              text-align: center;
+               margin: 10px;
+            
+}
+
+.stop-menu:hover {
+     filter: hue-rotate(40deg);
+}
+
+.stop-menu:hover span {
+    opacity: 0;
+}
+
+.stop-menu:hover::after {
+  opacity: 1;
+}
+
+.button-ul {
+    text-align: center;
+     background-image: url("Курс картинки/Button.png");
+      margin: 10px;
+    width: 270px;
+     height: 110px;
+      border-radius: 20px;
+       font-size: 50px;
+        font-family: 'Pusab-Regular','Pusab-Medium','PP-Pangram-Sans-Rounded-Bold';
+         -webkit-text-stroke: 3px #000000;
+           color: white;
+            background-size: cover;
+             background-position: center;
+}
+
+.main-button-ul {
+    margin-left: 3%;
+     filter: hue-rotate(20deg)
+}
+
+.main-button-ul:hover {
+    filter: hue-rotate(60deg)
+}
+
+.button-nav {
+     background-image: url("Курс картинки/Buttoncircle.png");
+      background-size: cover;
+       background-position: center;
+        width: 155px;
+         height: 123px;
+          text-align: center;
+           border: none;
+            border-radius: 50%;
+             -webkit-text-stroke: 5px #000000;
+              color: white;
+                font-size: 140px;
+                 font-family: 'Pusab-Regular','Pusab-Medium','PP-Pangram-Sans-Rounded-Bold';
+                  padding-top: 2%;
+                   margin-left: 91%;
+                    position: fixed;
+                     bottom: 1%;
+                      text-decoration: none;
+               
+}
+
+.button-nav span {
+    text-shadow: 0px 0px 5px rgba(0, 0, 0, 0.5);
+     position: relative;
+      top: 5%;
+}
+
+figcaption {
+    margin-top: 8px;
+     font-size: 25px;
+      color: #979797;
+}
+
+.imgpicstop {
+    width: 100%;
+     height: auto;
+      border: 3px solid black;
+       border-radius: 25px;
+}
+
+.vidpicstop {
+    width: 100%;
+     height: auto;
+      border: 3px solid black;
+       border-radius: 25px;
+}
+
+.stopgallery {
+    display: grid;
+     grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+       margin: 0 auto;
+}
+
+.stopvidgallery {
+    display: grid;
+     grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+       margin: 0 auto;
+}
+
+@media (max-device-width: 320px) {
+
+.text-block1 {
+    font-size: 40px;
+     margin-left: 40px;
+}
+
+.col-tr-img {
+    margin-top: 150px;
+     width: 38%;
+}
+
+.br-that-can-be-deleted-320px-screen {
+    display: none;
+}
+
+.item-that-can-be-deleted-320px-screen {
+    display: none;
+}
+
+.ul-menu .li-menu .button-ul {
+    text-align: center;
+     background-image: url("Курс картинки/Button.png");
+      margin: 10px 10px 10px 35px;
+       width: 824.5px;
+        height: 342.55px;
+         border-radius: 65px;
+          font-size: 130px;
+           font-family: 'Pusab-Regular', 'Pusab-Medium', 'PP-Pangram-Sans-Rounded-Bold';
+            -webkit-text-stroke: 8px #000000;
+             color: white;
+              background-size: cover;
+               background-position: center;
+}
+
+.move-menu {
+    margin: 10px 10px 10px 35px;
+}
+
+.stop-menu {
+    margin: 10px 10px 10px 35px;
+}
+
+.alpha-menu {
+    margin: 10px 10px 10px 35px;
+}
+
+.toggle-menu {
+    margin: 10px 10px 10px 35px;
+}
+
+.first-li-menu {
+    margin-left: 35px;
+}
+
+.ul-menu .li-menu .button-ul {
+    text-align: center;
+     background-image: url("Курс картинки/Button.png");
+      margin: 10px 10px 10px 35px;
+       width: 824.5px;
+        height: 342.55px;
+         border-radius: 65px;
+          font-size: 130px;
+           font-family: 'Pusab-Regular', 'Pusab-Medium', 'PP-Pangram-Sans-Rounded-Bold';
+            -webkit-text-stroke: 8px #000000;
+             color: white;
+              background-size: cover;
+               background-position: center;
+}
+
+.main-button-ul {
+    margin-left: 35px;
+}
+
+.button-nav {
+     background-image: url("Курс картинки/Buttoncircle.png");
+      background-size: cover;
+       background-position: center;
+        width: 155px;
+         height: 140px;
+          text-align: center;
+           border: none;
+            border-radius: 50%;
+             -webkit-text-stroke: 5px #000000;
+              color: white;
+                font-size: 140px;
+                 font-family: 'Pusab-Regular','Pusab-Medium','PP-Pangram-Sans-Rounded-Bold';
+                  padding-top: 2%;
+                   margin-left: 82.5%;
+                    position: fixed;
+                     bottom: 1%;
+                      text-decoration: none;
+               
+}
+
+.button-nav span {
+    top: 14%;
+}
+
+.stopgallery {
+    grid-template-columns: 1fr;
+}
+
+.stopvidgallery {
+    grid-template-columns: 1fr;
+}
+
+.imgpicstop {
+    border: 7px solid black;
+}
+
+.vidpicstop {
+    border: 7px solid black;
+}
+
+}
+
+@media (max-device-width: 375px) and (min-device-width: 321px) {
+
+.text-block1 {
+    font-size: 40px;
+     margin-left: 40px;
+}
+
+.col-tr-img {
+    margin-top: 150px;
+     width: 38%;
+}
+
+.br-that-can-be-deleted-375px-screen {
+    display: none;
+}
+
+.h2-list {
+    font-size: 65px;
+}
+
+.item-that-can-be-deleted-320px-screen {
+    display: none;
+}
+
+.ul-menu .li-menu .button-ul {
+    text-align: center;
+     background-image: url("Курс картинки/Button.png");
+      margin: 10px 10px 10px 35px;
+       width: 824.5px;
+        height: 342.55px;
+         border-radius: 65px;
+          font-size: 130px;
+           font-family: 'Pusab-Regular', 'Pusab-Medium', 'PP-Pangram-Sans-Rounded-Bold';
+            -webkit-text-stroke: 8px #000000;
+             color: white;
+              background-size: cover;
+               background-position: center;
+}
+
+.move-menu {
+    margin: 10px 10px 10px 35px;
+}
+
+.stop-menu {
+    margin: 10px 10px 10px 35px;
+}
+
+.alpha-menu {
+    margin: 10px 10px 10px 35px;
+}
+
+.toggle-menu {
+    margin: 10px 10px 10px 35px;
+}
+
+.first-li-menu {
+    margin-left: 35px;
+}
+
+.ul-menu .li-menu .button-ul {
+    text-align: center;
+     background-image: url("Курс картинки/Button.png");
+      margin: 10px 10px 10px 35px;
+       width: 824.5px;
+        height: 342.55px;
+         border-radius: 65px;
+          font-size: 130px;
+           font-family: 'Pusab-Regular', 'Pusab-Medium', 'PP-Pangram-Sans-Rounded-Bold';
+            -webkit-text-stroke: 8px #000000;
+             color: white;
+              background-size: cover;
+               background-position: center;
+}
+
+.main-button-ul {
+    margin-left: 35px;
+}
+
+.button-nav {
+     background-image: url("Курс картинки/Buttoncircle.png");
+      background-size: cover;
+       background-position: center;
+        width: 155px;
+         height: 140px;
+          text-align: center;
+           border: none;
+            border-radius: 50%;
+             -webkit-text-stroke: 5px #000000;
+              color: white;
+                font-size: 140px;
+                 font-family: 'Pusab-Regular','Pusab-Medium','PP-Pangram-Sans-Rounded-Bold';
+                  padding-top: 2%;
+                   margin-left: 82.5%;
+                    position: fixed;
+                     bottom: 1%;
+                      text-decoration: none;
+               
+}
+
+.button-nav span {
+    top: 14%;
+}
+
+.stopgallery {
+    grid-template-columns: 1fr;
+}
+
+.stopvidgallery {
+    grid-template-columns: 1fr;
+}
+
+.imgpicstop {
+    border: 7px solid black;
+}
+
+.vidpicstop {
+    border: 7px solid black;
+}
+
+}
+
+@media (max-device-width: 425px) and (min-device-width: 376px) {
+
+.text-block1 {
+    font-size: 40px;
+     margin-left: 40px;
+}
+
+.col-tr-img {
+    margin-top: 150px;
+     width: 38%;
+}
+
+.br-that-can-be-deleted-425px-screen {
+    display: none;
+}
+
+.h2-list {
+    font-size: 65px;
+}
+
+.item-that-can-be-deleted-425-375-768px-screen {
+    display: none;
+}
+
+.ul-menu .li-menu .button-ul {
+    text-align: center;
+     background-image: url("Курс картинки/Button.png");
+      margin: 10px 10px 10px 105px;
+       width: 687.03px;
+        height: 285.45px;
+         border-radius: 65px;
+          font-size: 120px;
+           font-family: 'Pusab-Regular', 'Pusab-Medium', 'PP-Pangram-Sans-Rounded-Bold';
+            -webkit-text-stroke: 7px #000000;
+             color: white;
+              background-size: cover;
+               background-position: center;
+}
+
+.move-menu {
+    margin: 10px 10px 10px 35px;
+}
+
+.stop-menu {
+    margin: 10px 10px 10px 35px;
+}
+
+.alpha-menu {
+    margin: 10px 10px 10px 35px;
+}
+
+.toggle-menu {
+    margin: 10px 10px 10px 35px;
+}
+
+.first-li-menu {
+    margin-left: 35px;
+}
+
+.ul-menu .li-menu .button-ul {
+    text-align: center;
+     background-image: url("Курс картинки/Button.png");
+      margin: 10px 10px 10px 105px;
+       width: 687.03px;
+        height: 285.45px;
+         border-radius: 65px;
+          font-size: 120px;
+           font-family: 'Pusab-Regular', 'Pusab-Medium', 'PP-Pangram-Sans-Rounded-Bold';
+            -webkit-text-stroke: 7px #000000;
+             color: white;
+              background-size: cover;
+               background-position: center;
+}
+
+.main-button-ul {
+    margin-left: 35px;
+}
+
+.button-nav {
+     background-image: url("Курс картинки/Buttoncircle.png");
+      background-size: cover;
+       background-position: center;
+        width: 155px;
+         height: 140px;
+          text-align: center;
+           border: none;
+            border-radius: 50%;
+             -webkit-text-stroke: 5px #000000;
+              color: white;
+                font-size: 140px;
+                 font-family: 'Pusab-Regular','Pusab-Medium','PP-Pangram-Sans-Rounded-Bold';
+                  padding-top: 2%;
+                   margin-left: 82.5%;
+                    position: fixed;
+                     bottom: 1%;
+                      text-decoration: none;
+               
+}
+
+.button-nav span {
+    top: 14%;
+}
+
+.stopgallery {
+    grid-template-columns: 1fr;
+}
+
+.stopvidgallery {
+    grid-template-columns: 1fr;
+}
+
+.imgpicstop {
+    border: 7px solid black;
+}
+
+.vidpicstop {
+    border: 7px solid black;
+}
+
+}
+
+@media (max-device-width: 768px) and (min-device-width: 426px) {
+
+.container1 {
+    margin-top: -70px;
+}
+
+.text-block1 {
+    font-size: 35px;
+     margin-left: 40px;
+}
+
+.col-tr-img {
+    margin-top: 120px;
+     width: 38%;
+}
+
+.br-that-can-be-in-768px-screen {
+    display: inline-block;
+}
+
+.h2-list {
+    font-size: 65px;
+}
+
+.item-that-can-be-deleted-425-375-768px-screen {
+    display: none;
+}
+
+.ul-menu .li-menu .button-ul {
+    text-align: center;
+     background-image: url("Курс картинки/Button.png");
+      margin: 10px 0px 10px -26.9px;
+       width: 458px;
+        height: 190.3px;
+         border-radius: 38px;
+          font-size: 90px;
+           font-family: 'Pusab-Regular', 'Pusab-Medium', 'PP-Pangram-Sans-Rounded-Bold';
+            -webkit-text-stroke: 5px #000000;
+             color: white;
+              background-size: cover;
+               background-position: center;
+}
+
+.move-menu {
+    margin: 10px 10px 10px 35px;
+}
+
+.stop-menu {
+    margin: 10px 10px 10px 35px;
+}
+
+.alpha-menu {
+    margin: 10px 10px 10px 35px;
+}
+
+.toggle-menu {
+    margin: 10px 10px 10px 35px;
+}
+
+.first-li-menu {
+    margin-left: 45px;
+}
+
+.ul-menu .li-menu .button-ul {
+    text-align: center;
+     background-image: url("Курс картинки/Button.png");
+      margin: 10px 0px 10px -26.9px;
+       width: 458px;
+        height: 190.3px;
+         border-radius: 38px;
+          font-size: 90px;
+           font-family: 'Pusab-Regular', 'Pusab-Medium', 'PP-Pangram-Sans-Rounded-Bold';
+            -webkit-text-stroke: 5px #000000;
+             color: white;
+              background-size: cover;
+               background-position: center;
+}
+
+.main-button-ul {
+    margin-left: 35px;
+}
+
+.button-nav {
+     background-image: url("Курс картинки/Buttoncircle.png");
+      background-size: cover;
+       background-position: center;
+        width: 155px;
+         height: 140px;
+          text-align: center;
+           border: none;
+            border-radius: 50%;
+             -webkit-text-stroke: 5px #000000;
+              color: white;
+                font-size: 140px;
+                 font-family: 'Pusab-Regular','Pusab-Medium','PP-Pangram-Sans-Rounded-Bold';
+                  padding-top: 2%;
+                   margin-left: 82.5%;
+                    position: fixed;
+                     bottom: 1%;
+                      text-decoration: none;
+               
+}
+
+.button-nav span {
+    top: 14%;
+}
+
+.stopgallery {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.stopvidgallery {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.stopgallery figure:nth-child(3) {
+    grid-column: 1 / -1;
+     justify-self: center;
+    }
+
+.stopgallery figure:nth-child(3) img {
+    width: auto;
+     max-width: 80%; 
+}
+    
+
+
+}
+
+@media (max-device-width: 1024px) and (min-device-width: 769px) {
+
+.container1 {
+    margin-top: -70px;
+}
+
+.text-block1 {
+    font-size: 35px;
+     margin-left: 40px;
+}
+
+.col-tr-img {
+    margin-top: 120px;
+     width: 38%;
+}
+
+.br-that-can-be-in-768px-screen {
+    display: inline-block;
+}
+
+.h2-list {
+    font-size: 65px;
+}
+
+.item-that-can-be-deleted-425-375-768px-screen {
+    display: none;
+}
+
+.ul-menu .li-menu .button-ul {
+    text-align: center;
+     background-image: url("Курс картинки/Button.png");
+      margin: 10px 0px 10px -9px;
+       width: 458px;
+        height: 190.3px;
+         border-radius: 38px;
+          font-size: 80px;
+           font-family: 'Pusab-Regular', 'Pusab-Medium', 'PP-Pangram-Sans-Rounded-Bold';
+            -webkit-text-stroke: 4.9px #000000;
+             color: white;
+              background-size: cover;
+               background-position: center;
+}
+
+.move-menu {
+    margin: 10px 10px 10px 35px;
+}
+
+.stop-menu {
+    margin: 10px 10px 10px 35px;
+}
+
+.alpha-menu {
+    margin: 10px 10px 10px 35px;
+}
+
+.toggle-menu {
+    margin: 10px 10px 10px 35px;
+}
+
+.stop-menu::after {
+    top: -54px;
+     font-size: 70px;
+      -webkit-text-stroke: 3.6px #000000;
+       left: 14.5%;
+}
+
+.first-li-menu {
+    margin-left: 45px;
+}
+
+.ul-menu .li-menu .button-ul {
+    text-align: center;
+     background-image: url("Курс картинки/Button.png");
+      margin: 10px 0px 10px -9px;
+       width: 458px;
+        height: 190.3px;
+         border-radius: 38px;
+          font-size: 80px;
+           font-family: 'Pusab-Regular', 'Pusab-Medium', 'PP-Pangram-Sans-Rounded-Bold';
+            -webkit-text-stroke: 4.9px #000000;
+             color: white;
+              background-size: cover;
+               background-position: center;
+}
+
+.main-button-ul {
+    margin-left: 35px;
+}
+
+.button-nav {
+     background-image: url("Курс картинки/Buttoncircle.png");
+      background-size: cover;
+       background-position: center;
+        width: 155px;
+         height: 140px;
+          text-align: center;
+           border: none;
+            border-radius: 50%;
+             -webkit-text-stroke: 5px #000000;
+              color: white;
+                font-size: 140px;
+                 font-family: 'Pusab-Regular','Pusab-Medium','PP-Pangram-Sans-Rounded-Bold';
+                  padding-top: 2%;
+                   margin-left: 82.5%;
+                    position: fixed;
+                     bottom: 1%;
+                      text-decoration: none;
+               
+}
+
+.button-nav span {
+    top: 14%;
+}
+
+.stopgallery {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.stopvidgallery {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.stopgallery figure:nth-child(3) {
+    grid-column: 1 / -1;
+     justify-self: center;
+    }
+
+.stopgallery figure:nth-child(3) img {
+    width: auto;
+     max-width: 80%; 
+}
+
+}
+
+@media (max-device-width: 1440px) and (min-device-width: 1025px) {
+
+.br-that-can-be-deleted-1440px-screen {
+    display: none;
+}
+
+.h2-list {
+    font-size: 45px;
+}
+
+.item-that-can-be-deleted-1440px-screen {
+    display: none;
+}
+
+.stop-menu {
+    margin-left: 35px;
+}
+
+.first-li-menu {
+    margin-left: -10px;
+}
+
+.stop-menu::after {
+    top: -48.7px;
+     font-size: 70px;
+      -webkit-text-stroke: 3.6px #000000;
+}
+
+.button-ul {
+    text-align: center;
+     background-image: url("Курс картинки/Button.png");
+      margin: 10px;
+       width: 421.2px;
+        height: 171.6px;
+         border-radius: 35px;
+          font-size: 69px;
+           font-family: 'Pusab-Regular', 'Pusab-Medium', 'PP-Pangram-Sans-Rounded-Bold';
+            -webkit-text-stroke: 3.6px #000000;
+             color: white;
+              background-size: cover;
+               background-position: center;
+}
+
+.main-button-ul {
+    margin-left: 46px;
+}
+
+.button-nav {
+    margin-left: 88.2%;
+}
+
+.button-nav span {
+    top: 6%;
+}
+
+}
